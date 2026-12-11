@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1192,
+  "structure": "umbrella",
+  "slug": "electricianmorayfield-113",
+  "project": "electrician-morayfield-signs-you-need-97c7c953382b27c5079ea9d39",
+  "parent_t1_ref": "electricianmorayfield-156",
+  "node_role": "feeder",
+  "money_target": "electricianmorayfield.au",
+  "primary_kw": "electrician morayfield signs you need",
+  "intended_url": "https://aumedia.neocities.org/electrician-morayfield-signs-you-need-97c7c953382b27c5079ea9d39/",
+  "tier": "T2",
+  "writeback_nonce": "398eabfdecf51f15",
+  "links": [
+    {
+      "target_url": "http://electrician-morayfield-questions-to-ask-db86fb5ce88fd1b1b8682d4.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "this guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
